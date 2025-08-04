@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+  }
+  
+  header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  /* Base nav styling */
+nav {
+  background-color: #444;
+  color: white;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 8px;
+}
+
+.nav-links a:hover {
+  background-color: #666;
+  border-radius: 5px;
+}
+
+/* Toggle button (hamburger) */
+.nav-toggle {
+  display: none;
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #444;
+    padding: 10px 0;
+  }
+
+  .nav-links a {
+    text-align: center;
+    padding: 10px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}
+
+  nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+  }
+
+  #interests div {
+    margin-bottom: 20px;
+    background-color: #eef2f5;
+    padding: 15px;
+    border-left: 4px solid #555;
+    border-radius: 6px;
+  }
+  
+  
+  section {
+    padding: 20px;
+    margin: 10px;
+    background: #fff;
+    border-radius: 8px;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 15px;
+    background: #333;
+    color: white;
+  }
+  
+  form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px;
+  }
+  
+  form button {
+    padding: 10px 20px;
+    background: #444;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  form button:hover {
+    background: #666;
+  }
+  
